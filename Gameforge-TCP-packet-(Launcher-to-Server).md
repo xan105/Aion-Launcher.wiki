@@ -1,4 +1,4 @@
-The Gameforge official Aion launcher gets some information from a remote server with the following ip:<br/> `update.aion.gfsrv.net (79.110.83.91)` on port `27500`.
+The Gameforge official Aion launcher gets some information from a remote server with the following ip: `update.aion.gfsrv.net (79.110.83.91)` on port `27500`.
 
 The tcp packets contains only a simple string "Aion-LIVE" or "Gameforge" with some binary data.
 
