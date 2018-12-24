@@ -88,8 +88,8 @@ l:106
 
 - `POST /Auth/LoginStart STS/1.0` header command
 - `s:1` step identification, each new request will have this value incremented; reponse will add a R to tell which step it answers to (s:1R in this case) 
-- `p:*25.32.195.182 0 1 0 565032826` this is your local ip and epoch from above in connect; I have no idea what the 0 1 0 are for tho.
-`l:106` length of the xml content
+- `p:*192.168.0.2 0 1 0 565032826` this is your local ip and epoch from above in connect; I have no idea what the `0 1 0` are for tho.
+- `l:106` length of the xml content
 - xml field are self explanatory.
   
 And you will get your first success reply from the server (yeah)
