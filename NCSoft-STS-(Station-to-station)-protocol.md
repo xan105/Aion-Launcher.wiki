@@ -110,7 +110,7 @@ s:1R
 POST /Auth/KeyData STS/1.0
 --------------------------
 
-You need to respond to with another scary string by computing a sha(256?) string made with your credentials (account**:**password) and the KeyData received earlier (`POST /Auth/LoginStart STS/1.0`).<br/>
+You need to respond to with another scary string by computing a sha(256?) string made with your credentials (account:password) and the KeyData received earlier (`POST /Auth/LoginStart STS/1.0`).<br/>
 A failed attempt (wrong password etc) will give you this :<br/>
 ```xml
 STS/1.0 400 ErrBadPasswd
