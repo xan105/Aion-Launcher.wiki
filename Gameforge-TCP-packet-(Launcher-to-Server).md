@@ -1,10 +1,10 @@
 The Gameforge official Aion launcher gets some information from a remote server with the following ip: `update.aion.gfsrv.net (79.110.83.91)` on port `27500`.
 
-The tcp packets contains only a simple string "Aion-LIVE" or "Gameforge" with some binary data.
+The tcp packet contains only a simple string "Aion-LIVE" or "Gameforge" with some binary data.
 
 Because of these binary data, it is easier to send a copy of the packet's content in hexadecimal format.
 
-Here are the hex that I have found :
+Here are the hex. that I have found :
 
 - Aion.bin current argument list : `0f0002000a0941494f4e2d4c495645`
 - Available sliders (News in the middle of the launcher) : `110005000a0941494f4e2d4c49564510`
