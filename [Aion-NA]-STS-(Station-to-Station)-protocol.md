@@ -46,7 +46,7 @@ l:224
   This is your local ip and the value is set to the first nic found (This might not be the addresse from the real nic that you use to go online).
   You can use the package [ip](https://www.npmjs.com/package/ip) for node to get the same result (use ip.local)
   
-- `<Epoch>time in seconde</Epoch>`
+- `<Epoch>time in seconds</Epoch>`
   Store it because you will need it in other packets.
   For node i recommend using the package [moment](https://www.npmjs.com/package/moment) to make the calculation, it is more simple.
   Here is an example of how to get the correct value for this field: 
