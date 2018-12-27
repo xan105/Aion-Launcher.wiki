@@ -20,7 +20,7 @@ socket.write("POST /Sts/Ping STS/1.0\r\nl:0\r\n\r\n","ascii");
 POST /Sts/Connect STS/1.0
 -------------------------
 
-Is use to init the connection and should be followed by `POST /Auth/LoginStart STS/1.0`
+Use to init the connection and should be followed by `POST /Auth/LoginStart STS/1.0`
 
 Example of a /Sts/Connect :
 
@@ -92,7 +92,7 @@ l:106
 - `l:106` length of the xml content
 - xml field are self explanatory.
   
-And you will get your first success reply from the server (yeah)
+And you will get your first success reply from the server (*yeah*)
 ```xml  
 STS/1.0 200 OK
 l:229
